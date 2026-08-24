@@ -146,3 +146,5 @@ The **Un1qq Made Hammer Customizer App** delivers an interactive, high-convertin
 * [ ] **AR Preview Mode:** Allow customers on un1qqmade.com to view their customized hammer in augmented reality using iOS Quick Look / Android WebXR.
 * [ ] **Parametric Text Engraver:** In-browser 3D text generation using OpenSCAD/CadQuery API backend.
 * [ ] **Community Preset Library:** Enable un1qqmade.com customers to share and rate custom color/logo configurations.
+* [ ] **QR Bin Inventory System:** Since modular components (blank head shells, handles, pommels) can be bulk-printed in advance, implement a QR-code scanning bin system to track physical part stock and automatically alert when parts need to be replenished.
+
