@@ -1,0 +1,18 @@
+{
+  "logos": [
+    {
+      "id": "chief-wahoo-alt1",
+      "name": "Chief Wahoo Alt1",
+      "glb_file": "chief-wahoo-alt1.glb",
+      "source_file": "Chief Wahoo Alt1.3mf",
+      "glbUrl": "/models/converted/chief-wahoo-alt1.glb"
+    },
+    {
+      "id": "head-makerworld-version-100",
+      "name": "Head (Makerworld Version)   100 ",
+      "glb_file": "head-makerworld-version-100.glb",
+      "source_file": "Head (MakerWorld Version) - 100_.3mf",
+      "glbUrl": "/models/converted/head-makerworld-version-100.glb"
+    }
+  ]
+}

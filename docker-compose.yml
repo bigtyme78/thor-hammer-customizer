@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  thor-hammer-customizer:
+    build: .
+    container_name: hammer-customizer-app
+    ports:
+      - "8082:5000"
+    volumes:
+      - ./server/data:/app/server/data
+      - ./server/uploads:/app/server/uploads
+      - F:/STL Files/Thor Hammers:/app/server/stl
+    restart: unless-stopped
