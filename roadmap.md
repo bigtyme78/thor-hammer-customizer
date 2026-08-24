@@ -147,4 +147,6 @@ The **Un1qq Made Hammer Customizer App** delivers an interactive, high-convertin
 * [ ] **Parametric Text Engraver:** In-browser 3D text generation using OpenSCAD/CadQuery API backend.
 * [ ] **Community Preset Library:** Enable un1qqmade.com customers to share and rate custom color/logo configurations.
 * [ ] **QR Bin Inventory System:** Since modular components (blank head shells, handles, pommels) can be bulk-printed in advance, implement a QR-code scanning bin system to track physical part stock and automatically alert when parts need to be replenished.
+* [ ] **Backend 3D Print Cost Calculator:** Integrate a cost-estimation calculator into the admin portal that dynamically aggregates filament material prices (per gram), electricity usage, printer wear-and-tear, and labor costs for each order to compute the exact cost of goods sold (COGS) and assist with dynamic retail pricing adjustments.
+
 
